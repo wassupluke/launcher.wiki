@@ -1,6 +1,6 @@
 # Contributing
 
-## There are several ways to contribute to this app
+## Ways to contribute
 
 - Found a **bug** or have an idea for a **new feature**? [Join the chat](https://s.jrpie.de/launcher-chat) or open an [issue](https://github.com/jrpie/Launcher/issues/).
     > Please note that I work on this project in my free time. Thus I might not respond immediately and not all ideas will be implemented.
