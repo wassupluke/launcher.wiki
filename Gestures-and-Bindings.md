@@ -1,16 +1,16 @@
 # Available Gestures
-## Swipe Gestures
+## Swipes
 - Up, down, left, or right.
 - Up, down, left, or right with two fingers.
 - Up or down on the left or right edge.
 - Left or right on the top or bottom edge.
 
-## Tap Gestures
+## Taps
 - Tap on date or time.
 - Double tap.
 - Long tap.
 
-## Tap-then-Swipe Gestures
+## Tap-then-Swipes
 tap then swipe up, down, left, or right
 
 ## Complex Gestures
