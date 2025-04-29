@@ -35,6 +35,3 @@ We're thrilled you're here and confident you'll love your new Android launcher! 
      alt="μLauncher All Apps list view without icons screenshot"
      height="400">
 <!-- missing μLauncher grid view screenshot-->
-
-## Read on...
-...to discover how to make the most of your new favorite launcher!
