@@ -1,5 +1,3 @@
-# Contributing
-
 ## Ways to contribute
 
 - Found a **bug** or have an idea for a **new feature**? [Join the chat](https://s.jrpie.de/launcher-chat) or open an [issue](https://github.com/jrpie/Launcher/issues/).
