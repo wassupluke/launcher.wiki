@@ -89,6 +89,14 @@ Place the current time above the current date on the home screen.
 
 > ### Launch search results
 
+Launches any app that matches user keyboard input when no other apps match.
+
+As you type inside the app drawer, the app narrows down the list of apps shown based on the app title matching your text input. For example, if you type, `a`, the app list narrows to any apps with a title containing the letter `a`. Continuing the example, if you then follow your `a` with the letter `m`, the list now shows only apps containing the letter combination `am` in that order. If the only app matching this combination was, for example, `Amazon`, simply typing `am` in the app drawer would immediately launch the `Amazon` app for you.
+
+This feature can become more powerful when combined with [renaming]() apps, effectively letting you define custom app names that could be considered 'aliases' or shortcuts. For instance, if you wanted to "bind" the keyboard input `gh` to open your `GitHub` app, you could rename `GitHub` to `GitHub gh`, `gh GitHub`, or simply `gh`. Assuming no other installed apps have the `gh` combination of letters in them, opening the app drawer and typing `gh` would immediately launch your `GitHub` app. 
+
+**type:**&nbsp;`toggle`
+
 > ### Search the web
 
 > ### Start keyboard for search
