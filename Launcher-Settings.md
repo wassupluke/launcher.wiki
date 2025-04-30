@@ -103,31 +103,79 @@ Press space to temporarily disable this feature and allow text entry without pre
 
 > ### Search the web
 
+Press return/enter while searching the app list to launch a web search.
+
+**type:**&nbsp;`toggle`
+
 > ### Start keyboard for search
+
+Automatically open the keyboard when the app drawer is opened.
+
+**type:**&nbsp;`toggle`
 
 > ### Double swipe actions
 
+Enable double swipe (two finger) actions as bindable gestures in launcher settings. Does not erase gesture bindings if accidentally turned off.
+
+**type:**&nbsp;`toggle`
+
 > ### Edge swipe actions
 
+Enable edge swipe (near edges of screen) actions as bindable gestures in launcher settings. Does not erase gesture bindings if accidentally turned off.
+
+**type:**&nbsp;`toggle`
+
 > ### Edge width
+
 Change how large a margin is used for detecting edge gestures. Shows the edge margin preview when using the slider.
+
+**type:**&nbsp;`slider`
 
 > ### Choose method for locking the screen
 
+There are two methods to lock the screen and unfortunately both have downsides.
+1. **`Device Admin`**
+  - Doesn't work with unlocking by fingerprint or face recognition.
+2. **`Accessibility Service`**
+  - Requires excessive privileges.
+  - μLauncher will use those privileges *only* for locking the screen.
+  - As a rule of thumb, it is [not recommended](https://android.stackexchange.com/questions/248171/is-it-safe-to-give-accessibility-permission-to-an-app) to grant access to accessibility services on a random app. Always review the [source code](https://github.com/jrpie/Launcher) before granting accessibility permissions so you familiarize yourself with what the code might do.
+  - On some devices, the start-up PIN will no longer be used for encrypting data after activating an accessibility service.
+    - This can be [reactivated](https://issuetracker.google.com/issues/37010136#comment36) afterwards.
+
+**type:**&nbsp;`text buttons`
+
+**options:**&nbsp;`USE DEVICE ADMIN`,`USE ACCESSIBILITY SERVICE`
 
 # Apps
 
 > ### Hidden apps
 
+Open an app drawer containing only hidden apps.
+
 > ### Don't show apps that are bound to a gesture in the app list
+
+Remove certain apps from the app drawer if they are already accessible via a gesture.
+
+Reduces redundancy and tidies up app drawer.
+
+**type:**&nbsp;`toggle`
 
 > ### Hide paused apps
 
+Remove paused apps from the app drawer.
+
+**type:**&nbsp;`toggle`
+
 > ### Hide private space from app list
+
+Remove private space from app drawer.
+
+**type:**&nbsp;`toggle`
 
 > ### Layout of app list
 
-Change how the apps are displayed when accessing the app drawer.
+Change how the apps are displayed when accessing the app drawer. By `Default`, all apps in the drawer will show in a vertically-scrolled list with their app icon and title. `Text` removes the app icons, shows only app titles in the drawer as a vertically-scrolled list. `Grid` shows apps with their app icon and title in a grid layout.
 
 **type:**&nbsp;`dropdown`
 
